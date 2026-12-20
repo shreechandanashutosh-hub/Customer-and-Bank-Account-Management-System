@@ -1,29 +1,37 @@
-# Banking System Database
+# Customer and Bank Account Management System (CABMS)
 
 ## Project Overview
-This project is a MySQL-based Banking System Database designed to manage banking operations and maintain structured financial records.
+
+This project is a MySQL-based Customer and Bank Account Management System designed to store and manage customer information and their associated bank account details using a relational database.
 
 ## Technologies Used
+
 - MySQL
 - SQL
 
 ## Key Features
-- Customer Management
-- Account Management
-- Branch Management
-- Transaction Management
-- Employee Management
-- Loan Management
-- Credit Card Management
+
+- Customer Information Management
+- Bank Account Management
+- One-to-One Relationship Between Customer and Bank
+- Unique Email Validation
+- Unique Bank Account Number Validation
+- Primary Key and Foreign Key Constraints
+- Default Account Balance
+- Customer Account Tracking
+- Data Integrity Management
 
 ## SQL Concepts Used
-- DDL and DML Commands
+
+- CREATE DATABASE and USE
+- CREATE TABLE and INSERT
 - Primary Key and Foreign Key
-- Constraints
-- Joins
-- Subqueries
-- Aggregate Functions
-- GROUP BY and HAVING
+- UNIQUE and NOT NULL Constraints
+- DEFAULT Constraint
+- One-to-One Relationship
+- STR_TO_DATE() Function
+- COMMIT Command
 
 ## Project Objective
-To design and manage a relational database that demonstrates practical SQL and database management skills.
+
+To design and implement a relational database using MySQL that demonstrates practical SQL skills, database design, relationship management, and data integrity through a customer and banking scenario.
